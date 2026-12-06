@@ -1,0 +1,45 @@
+{
+  "scopes": {
+    "Yongzheng": {
+      "all": {
+        "entries": 9400,
+        "han_characters": 1103314
+      },
+      "01-13": {
+        "entries": 9400,
+        "han_characters": 1103314
+      }
+    },
+    "Qianlong": {
+      "all": {
+        "entries": 83646,
+        "han_characters": 11426830
+      },
+      "01-10": {
+        "entries": 15931,
+        "han_characters": 1747546
+      },
+      "11-20": {
+        "entries": 15209,
+        "han_characters": 1896020
+      },
+      "21-30": {
+        "entries": 14843,
+        "han_characters": 1756960
+      },
+      "31-40": {
+        "entries": 13963,
+        "han_characters": 2054826
+      },
+      "41-50": {
+        "entries": 12143,
+        "han_characters": 1849578
+      },
+      "51-60": {
+        "entries": 11557,
+        "han_characters": 2121900
+      }
+    }
+  },
+  "excluded_or_flagged_anchors": 1
+}
